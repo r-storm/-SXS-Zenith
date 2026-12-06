@@ -1,0 +1,14 @@
+{
+  "_note": "Members who changed their in-game name. 'on' is the first snapshot under the new name. The site follows these so history, growth and profiles carry over. 'proof' says how each was matched.",
+  "renames": [
+    { "from": "Sulenta", "to": "Portir", "on": "2026-10-12", "proof": "player ID" },
+    { "from": "Spotschi", "to": "Depressionitself", "on": "2026-10-25", "proof": "player ID" },
+    { "from": "UnorthodoxStyle", "to": "Unorthodox", "on": "2026-11-09", "proof": "player ID" },
+    { "from": "Синтия", "to": "Synthia", "on": "2026-11-09", "proof": "player ID" },
+    { "from": "AJarofPicklez", "to": "LigmaPickle", "on": "2026-11-15", "proof": "player ID" },
+    { "from": "Billiana", "to": "Billythekid", "on": "2026-12-06", "proof": "player ID" },
+    { "from": "LigmaPickle", "to": "PickleBoi", "on": "2026-12-06", "proof": "confirmed by guild officer" },
+    { "from": "Baki", "to": "RIP-Baki", "on": "2026-12-06", "proof": "confirmed by guild officer" },
+    { "from": "JetPilot", "to": "ripJet", "on": "2026-12-06", "proof": "confirmed by guild officer" }
+  ]
+}

@@ -178,6 +178,26 @@
   var rawCache = {}, snapCache = {};
   var PROFILE_LOOKBACK = 8;
 
+  // Members who changed their in-game name (data/renames.json). Snapshots keep
+  // the name as it was then; anything matched across snapshots goes through
+  // nameKey, the member's latest name, so history and growth carry over.
+  var renamedTo = {}, renameList = [];
+  // Earlier names of a member, up to the snapshot on screen, oldest first.
+  function formerNames(name, dir) {
+    var out = [], cur = name, hops = 0, hit;
+    do {
+      hit = null;
+      renameList.forEach(function (r) { if (r.to === cur && r.on <= dir) hit = r; });
+      if (hit) { out.unshift(hit.from); cur = hit.from; }
+    } while (hit && hops++ < 20);
+    return out;
+  }
+  function nameKey(name) {
+    var k = name, hops = 0;
+    while (renamedTo.hasOwnProperty(k) && hops++ < 20) k = renamedTo[k];
+    return k;
+  }
+
   function loadRaw(dir) {
     if (rawCache[dir]) return rawCache[dir];
     var base = 'data/snapshots/' + dir + '/';
@@ -200,17 +220,28 @@
     if (snapCache[dir]) return snapCache[dir];
     var older = state.dirs.filter(function (d) { return d < dir; }).reverse().slice(0, PROFILE_LOOKBACK);
     var req = loadRaw(dir).then(function (raw) {
-      var names = (raw.week.roster || []).concat(raw.week.conquest || []).map(function (r) { return r.name; });
+      // Keyed by nameKey; the value is the name this snapshot uses.
+      var names = {};
+      (raw.week.roster || []).concat(raw.week.conquest || []).forEach(function (r) { names[nameKey(r.name)] = r.name; });
       var have = {}, borrowed = [];
-      (raw.profiles.profiles || []).forEach(function (pr) { have[pr.name] = true; });
+      (raw.profiles.profiles || []).forEach(function (pr) { have[nameKey(pr.name)] = true; });
       function walk(k) {
-        var missing = names.some(function (n) { return !have[n]; });
+        var missing = Object.keys(names).some(function (n) { return !have[n]; });
         if (!missing || k >= older.length) return buildSnapshot(raw, borrowed);
         return loadRaw(older[k]).then(function (r) {
           if ((r.week.season || null) !== (raw.week.season || null)) return;
           (r.profiles.profiles || []).forEach(function (pr) {
-            if (have[pr.name] || names.indexOf(pr.name) === -1) return;
-            have[pr.name] = true;
+            var key = nameKey(pr.name);
+            if (have[key] || !names.hasOwnProperty(key)) return;
+            have[key] = true;
+            // A capture taken under an earlier name is shown under this one.
+            if (pr.name !== names[key]) {
+              var copy = {};
+              Object.keys(pr).forEach(function (f) { copy[f] = pr[f]; });
+              copy.formerName = pr.name;
+              copy.name = names[key];
+              pr = copy;
+            }
             borrowed.push(pr);
           });
         }, function () {}).then(function () { return walk(k + 1); });
@@ -249,7 +280,7 @@
       if (p.rank == null) p.rank = (pr.badges && pr.badges.rank) || null;
     });
 
-    var seen = {};
+    var seen = {}, byKey = {};
     var list = Object.keys(byName).map(function (k) { return byName[k]; });
     list.forEach(function (p) {
       p.power_n = parseNum(p.power);
@@ -266,6 +297,8 @@
       p.stat_n.gear = avgOf(p.profile && p.profile.gear);
       p.stat_n.tech = avgOf(p.profile && p.profile.technique);
       p.stat_n.charm = avgOf(p.profile && p.profile.charm);
+      p.key = nameKey(p.name);
+      byKey[p.key] = p;
       var base = slugify(p.name), slug = base, n = 1;
       while (seen[slug]) slug = base + '-' + (++n);
       seen[slug] = true;
@@ -281,7 +314,8 @@
       guild: (first.badges && first.badges.guildTitle) || 'Zenith',
       server: (first.badges && first.badges.serverTitle) || null,
       players: list,
-      byName: byName
+      byName: byName,
+      byKey: byKey
     };
   }
 
@@ -344,10 +378,10 @@
     var prevPos = {};
     if (previous) {
       previous.players.slice().sort(function (a, b) { return (b.power_n == null ? -1 : b.power_n) - (a.power_n == null ? -1 : a.power_n); })
-        .forEach(function (p, i) { if (p.power_n != null) prevPos[p.name] = i + 1; });
+        .forEach(function (p, i) { if (p.power_n != null) prevPos[p.key] = i + 1; });
     }
     players.forEach(function (p) {
-      var prev = previous ? previous.byName[p.name] : null;
+      var prev = previous ? previous.byKey[p.key] : null;
       p.delta = {
         power: fmtDelta(p.power_n, prev ? prev.power_n : null),
         total: fmtDelta(p.total_n, prev ? prev.total_n : null),
@@ -358,7 +392,7 @@
       p.totalGain = prev && prev.total_n != null && p.total_n != null ? p.total_n - prev.total_n : null;
       p.growth = {
         power: prev && prev.power_n != null && p.power_n != null ? p.power_n - prev.power_n : null,
-        places: prevPos[p.name] && p.pos.power_n ? prevPos[p.name] - p.pos.power_n : null,
+        places: prevPos[p.key] && p.pos.power_n ? prevPos[p.key] - p.pos.power_n : null,
         rank: null
       };
     });
@@ -383,16 +417,16 @@
     // Each member's line in every snapshot up to this one.
     var weeks = (history || []).map(function (h) {
       var roster = {}, dmg = {}, top = 0;
-      (h.week.roster || []).forEach(function (r) { roster[r.name] = r; top = Math.max(top, parseNum(r.week) || 0); });
-      (h.week.conquest || []).forEach(function (c) { dmg[c.name] = parseNum(c.dmg); });
+      (h.week.roster || []).forEach(function (r) { roster[nameKey(r.name)] = r; top = Math.max(top, parseNum(r.week) || 0); });
+      (h.week.conquest || []).forEach(function (c) { dmg[nameKey(c.name)] = parseNum(c.dmg); });
       return { dir: h.dir, t: dirDate(h.dir).getTime(), season: h.week.season || null, roster: roster, dmg: dmg, top: top };
     });
     // Power and damage charts stop at the season start; donations carry over,
     // so the streak below still counts every week.
     players.forEach(function (p) {
-      p.history = weeks.filter(function (w) { return w.season === current.season && w.roster[p.name]; }).map(function (w) {
-        var r = w.roster[p.name];
-        return { dir: w.dir, t: w.t, power: parseNum(r.power), total: parseNum(r.total), dmg: w.dmg[p.name] != null ? w.dmg[p.name] : null };
+      p.history = weeks.filter(function (w) { return w.season === current.season && w.roster[p.key]; }).map(function (w) {
+        var r = w.roster[p.key];
+        return { dir: w.dir, t: w.t, power: parseNum(r.power), total: parseNum(r.total), dmg: w.dmg[p.key] != null ? w.dmg[p.key] : null };
       });
     });
     // Donation streak: game weeks in a row, ending with this one, where the
@@ -425,7 +459,7 @@
     players.forEach(function (p) {
       p.streak = 0;
       for (var k = gameWeeks.length - 1; k >= 0; k--) {
-        var w = gameWeeks[k], r = w.roster[p.name];
+        var w = gameWeeks[k], r = w.roster[p.key];
         if (!r || !(w.top > 0 && parseNum(r.week) >= DONATE_LEVEL * w.top)) break;
         p.streak++;
       }
@@ -447,8 +481,8 @@
       since = {
         power: fmtDelta(sum('power_n'), sumOf(previous.players, 'power_n')),
         dmg: fmtDelta(sum('dmg_n'), sumOf(previous.players, 'dmg_n')),
-        joined: on(current).filter(function (p) { return !previous.byName[p.name]; }).length,
-        left: on(previous).filter(function (p) { return !current.byName[p.name]; }).length
+        joined: on(current).filter(function (p) { return !previous.byKey[p.key]; }).length,
+        left: on(previous).filter(function (p) { return !current.byKey[p.key]; }).length
       };
     }
     var counts = {};
@@ -1991,6 +2025,7 @@
       icon('down', 'size-4 transition-transform group-open:rotate-180') + '<span class="group-open:hidden">More</span><span class="hidden group-open:inline">Less</span></summary>' +
       '<div class="flex flex-wrap items-end gap-x-12 gap-y-4 px-5 pb-4 pt-2 text-sm sm:px-6"><dl class="flex flex-wrap gap-x-12 gap-y-4">' +
       dl('Player ID', esc(pr.playerId || '-')) +
+      (formerNames(p.name, m.dir).length ? dl('Formerly', esc(formerNames(p.name, m.dir).join(', '))) : '') +
       dl('Likes', esc(pr.likes || '-') + up(parseNum(pr.likes), was && parseNum(was.likes))) +
       '</dl><div class="sm:hidden">' + shotThumb(p) + '</div></div></details></section>';
 
@@ -3195,6 +3230,14 @@
       window.scrollTo(0, 0); return;
     }
     var p = state.players.filter(function (x) { return x.slug === slug; })[0];
+    // A link made under another of the member's names, earlier or later.
+    if (!p) {
+      var keys = {};
+      renameList.forEach(function (r) {
+        if (slugify(r.from) === slug || slugify(r.to) === slug) keys[nameKey(r.to)] = true;
+      });
+      p = state.players.filter(function (x) { return keys[x.key]; })[0];
+    }
     if (p) renderProfile(p); else renderNotFound(slug);
     window.scrollTo(0, 0);
   }
@@ -3208,8 +3251,13 @@
       (local ? ' Browsers block reading JSON from a file:// address. Serve the folder with a local web server, or open the GitHub Pages site.' : '');
   }
 
-  fetchJSON('data/snapshots.json').then(function (dirs) {
-    dirs = dirs.slice().sort();
+  Promise.all([
+    fetchJSON('data/snapshots.json'),
+    fetchJSON('data/renames.json').catch(function () { return { renames: [] }; })
+  ]).then(function (res) {
+    var dirs = res[0].slice().sort();
+    renameList = (res[1] && res[1].renames) || [];
+    renameList.forEach(function (r) { renamedTo[r.from] = r.to; });
     if (!dirs.length) throw new Error('data/snapshots.json lists no snapshots.');
     state.dirs = dirs;
     state.latest = dirs[dirs.length - 1];
