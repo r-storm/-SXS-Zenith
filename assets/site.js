@@ -181,21 +181,33 @@
   // Members who changed their in-game name (data/renames.json). Snapshots keep
   // the name as it was then; anything matched across snapshots goes through
   // nameKey, the member's latest name, so history and growth carry over.
-  var renamedTo = {}, renameList = [];
+  // Renames are followed in date order, each at most once, so a member who
+  // goes back to an old name (Billiana -> Billythekid -> Billiana) resolves
+  // to one key whichever of the names a snapshot used.
+  var renameList = [], nameKeyCache = {};
   // Earlier names of a member, up to the snapshot on screen, oldest first.
   function formerNames(name, dir) {
-    var out = [], cur = name, hops = 0, hit;
+    var out = [], cur = name, before = dir, used = [], hit;
     do {
       hit = null;
-      renameList.forEach(function (r) { if (r.to === cur && r.on <= dir) hit = r; });
-      if (hit) { out.unshift(hit.from); cur = hit.from; }
-    } while (hit && hops++ < 20);
-    return out;
+      renameList.forEach(function (r) {
+        if (r.to === cur && r.on <= before && used.indexOf(r) < 0 && (!hit || r.on >= hit.on)) hit = r;
+      });
+      if (hit) { used.push(hit); out.unshift(hit.from); cur = hit.from; before = hit.on; }
+    } while (hit);
+    return out.filter(function (n, i) { return n !== name && out.indexOf(n) === i; });
   }
   function nameKey(name) {
-    var k = name, hops = 0;
-    while (renamedTo.hasOwnProperty(k) && hops++ < 20) k = renamedTo[k];
-    return k;
+    if (nameKeyCache.hasOwnProperty(name)) return nameKeyCache[name];
+    var k = name, since = '', used = [], hit;
+    do {
+      hit = null;
+      renameList.forEach(function (r) {
+        if (r.from === k && r.on >= since && used.indexOf(r) < 0 && (!hit || r.on < hit.on)) hit = r;
+      });
+      if (hit) { used.push(hit); k = hit.to; since = hit.on; }
+    } while (hit);
+    return (nameKeyCache[name] = k);
   }
 
   function loadRaw(dir) {
@@ -3257,7 +3269,7 @@
   ]).then(function (res) {
     var dirs = res[0].slice().sort();
     renameList = (res[1] && res[1].renames) || [];
-    renameList.forEach(function (r) { renamedTo[r.from] = r.to; });
+    nameKeyCache = {};
     if (!dirs.length) throw new Error('data/snapshots.json lists no snapshots.');
     state.dirs = dirs;
     state.latest = dirs[dirs.length - 1];

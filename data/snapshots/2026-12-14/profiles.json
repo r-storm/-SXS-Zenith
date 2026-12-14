@@ -1,0 +1,2512 @@
+{
+  "capturedAt": "2026-12-14T12:14:00.000Z",
+  "label": "Week 13",
+  "source": "captures/2026-12-14/profiles/ (profile_01..60, 60 unique; profile_04 was a half-open menu frame, replaced by a single-row regrab of Beicin)",
+  "profiles": [
+    {
+      "file": "profile_01.png",
+      "name": "AsterBlaze",
+      "playerId": "700290800086",
+      "power": "63.7M",
+      "class": "Magister",
+      "classLevel": 346,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Miyo",
+      "fantomonSpecies": "Pandarial",
+      "likes": "12.8K",
+      "stats": {
+        "atk": "4.57M",
+        "def": "3.78M",
+        "hp": "19.2M",
+        "spd": "3.03M"
+      },
+      "gear": [
+        "+180",
+        "+180",
+        "+180",
+        "+180",
+        "+180"
+      ],
+      "technique": [
+        162,
+        161,
+        161,
+        161
+      ],
+      "charm": [
+        161,
+        161,
+        161,
+        161
+      ]
+    },
+    {
+      "file": "profile_02.png",
+      "name": "Karny",
+      "playerId": "700290804645",
+      "power": "104M",
+      "class": "Templar",
+      "classLevel": 454,
+      "level": 214,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "7.8K",
+      "stats": {
+        "atk": "6.89M",
+        "def": "7.62M",
+        "hp": "33.2M",
+        "spd": "5.29M"
+      },
+      "gear": [
+        "+230",
+        "+229",
+        "+225",
+        "+225",
+        "+225"
+      ],
+      "technique": [
+        215,
+        215,
+        215,
+        215
+      ],
+      "charm": [
+        215,
+        215,
+        214,
+        214
+      ]
+    },
+    {
+      "file": "profile_03.png",
+      "name": "Riven",
+      "playerId": "700290800729",
+      "power": "60.5M",
+      "class": "Prophet",
+      "classLevel": 279,
+      "level": 204,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "2.98K",
+      "stats": {
+        "atk": "3.6M",
+        "def": "3.29M",
+        "hp": "24.9M",
+        "spd": "2.86M"
+      },
+      "gear": [
+        "+225",
+        "+225",
+        "+216",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        194,
+        194,
+        194,
+        194
+      ],
+      "charm": [
+        193,
+        193,
+        193,
+        193
+      ]
+    },
+    {
+      "file": "profile_04.png",
+      "name": "Beicin",
+      "playerId": "700290803806",
+      "power": "87.2M",
+      "class": "Ravager",
+      "classLevel": 325,
+      "level": 213,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Jacaré",
+      "fantomonSpecies": "Pandarial",
+      "likes": "4.74K",
+      "stats": {
+        "atk": "7.06M",
+        "def": "6.29M",
+        "hp": "26M",
+        "spd": "5.24M"
+      },
+      "gear": [
+        "+225",
+        "+223",
+        "+225",
+        "+225",
+        "+225"
+      ],
+      "technique": [
+        216,
+        216,
+        216,
+        215
+      ],
+      "charm": [
+        215,
+        215,
+        215,
+        215
+      ]
+    },
+    {
+      "file": "profile_05.png",
+      "name": "Mila",
+      "playerId": "700290804651",
+      "power": "48.1M",
+      "class": "Magister",
+      "classLevel": 275,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Black&White",
+      "fantomonSpecies": "Pandarial",
+      "likes": "2.76K",
+      "stats": {
+        "atk": "3.84M",
+        "def": "3.17M",
+        "hp": "14M",
+        "spd": "2.5M"
+      },
+      "gear": [
+        "+210",
+        "+205",
+        "+210",
+        "+210",
+        "+205"
+      ],
+      "technique": [
+        189,
+        189,
+        188,
+        188
+      ],
+      "charm": [
+        188,
+        188,
+        188,
+        188
+      ]
+    },
+    {
+      "file": "profile_06.png",
+      "name": "Philins",
+      "playerId": "700290801383",
+      "power": "66.9M",
+      "class": "Templar",
+      "classLevel": 284,
+      "level": 209,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.17K",
+      "stats": {
+        "atk": "4.48M",
+        "def": "4.83M",
+        "hp": "22.6M",
+        "spd": "3.44M"
+      },
+      "gear": [
+        "+205",
+        "+200",
+        "+200",
+        "+203",
+        "+205"
+      ],
+      "technique": [
+        199,
+        199,
+        199,
+        199
+      ],
+      "charm": [
+        199,
+        199,
+        198,
+        198
+      ]
+    },
+    {
+      "file": "profile_07.png",
+      "name": "Шипр",
+      "playerId": "700290800575",
+      "power": "77.2M",
+      "class": "Templar",
+      "classLevel": 331,
+      "level": 212,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "likes": "3.76K",
+      "stats": {
+        "atk": "5.3M",
+        "def": "5.62M",
+        "hp": "23.4M",
+        "spd": "3.66M"
+      },
+      "gear": [
+        "+220",
+        "+217",
+        "+215",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        204,
+        204,
+        204,
+        204
+      ],
+      "charm": [
+        204,
+        203,
+        203,
+        203
+      ]
+    },
+    {
+      "file": "profile_08.png",
+      "name": "PureNight",
+      "playerId": "700290802021",
+      "power": "51.4M",
+      "class": "Prophet",
+      "classLevel": 303,
+      "level": 203,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "1.87K",
+      "stats": {
+        "atk": "3.04M",
+        "def": "2.88M",
+        "hp": "19.9M",
+        "spd": "2.32M"
+      },
+      "gear": [
+        "+210",
+        "+210",
+        "+210",
+        "+210",
+        "+207"
+      ],
+      "technique": [
+        195,
+        195,
+        195,
+        195
+      ],
+      "charm": [
+        194,
+        194,
+        194,
+        194
+      ]
+    },
+    {
+      "file": "profile_09.png",
+      "name": "Ouvreboites",
+      "playerId": "700290802747",
+      "power": "69.2M",
+      "class": "Templar",
+      "classLevel": 302,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "2.92K",
+      "stats": {
+        "atk": "4.4M",
+        "def": "5.12M",
+        "hp": "23.5M",
+        "spd": "3.26M"
+      },
+      "gear": [
+        "+210",
+        "+207",
+        "+210",
+        "+210",
+        "+210"
+      ],
+      "technique": [
+        195,
+        195,
+        195,
+        195
+      ],
+      "charm": [
+        195,
+        195,
+        195,
+        194
+      ]
+    },
+    {
+      "file": "profile_10.png",
+      "name": "kyo.",
+      "playerId": "700290800306",
+      "power": "72.9M",
+      "class": "Ravager",
+      "classLevel": 280,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "likes": "2.95K",
+      "stats": {
+        "atk": "5.15M",
+        "def": "4.8M",
+        "hp": "24.5M",
+        "spd": "4.72M"
+      },
+      "gear": [
+        "+214",
+        "+214",
+        "+214",
+        "+214",
+        "+213"
+      ],
+      "technique": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "charm": [
+        200,
+        200,
+        200,
+        199
+      ]
+    },
+    {
+      "file": "profile_11.png",
+      "name": "Sparklie",
+      "playerId": "700290802157",
+      "power": "83.2M",
+      "class": "Magister",
+      "classLevel": 327,
+      "level": 214,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Gendut",
+      "fantomonSpecies": "Pandarial",
+      "likes": "6.46K",
+      "stats": {
+        "atk": "6.34M",
+        "def": "5.41M",
+        "hp": "26.4M",
+        "spd": "4.72M"
+      },
+      "gear": [
+        "+220",
+        "+220",
+        "+218",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        212,
+        210,
+        210,
+        210
+      ],
+      "charm": [
+        210,
+        211,
+        210,
+        210
+      ]
+    },
+    {
+      "file": "profile_12.png",
+      "name": "CronosLogia",
+      "playerId": "700290805172",
+      "power": "75.1M",
+      "class": "Ravager",
+      "classLevel": 309,
+      "level": 210,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "4.41K",
+      "stats": {
+        "atk": "5.67M",
+        "def": "4.1M",
+        "hp": "22.6M",
+        "spd": "4.32M"
+      },
+      "gear": [
+        "+215",
+        "+213",
+        "+215",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        201,
+        201,
+        201,
+        201
+      ],
+      "charm": [
+        201,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "file": "profile_13.png",
+      "name": "Yukka",
+      "playerId": "700290802844",
+      "power": "53.4M",
+      "class": "Ravager",
+      "classLevel": 280,
+      "level": 204,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Neo",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "2.55K",
+      "stats": {
+        "atk": "3.72M",
+        "def": "3.09M",
+        "hp": "15.9M",
+        "spd": "3.37M"
+      },
+      "gear": [
+        "+195",
+        "+192",
+        "+195",
+        "+195",
+        "+195"
+      ],
+      "technique": [
+        186,
+        186,
+        186,
+        186
+      ],
+      "charm": [
+        186,
+        186,
+        185,
+        185
+      ]
+    },
+    {
+      "file": "profile_14.png",
+      "name": "Tangiro",
+      "playerId": "700290802181",
+      "power": "47.9M",
+      "class": "Ravager",
+      "classLevel": 301,
+      "level": 204,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "2.38K",
+      "stats": {
+        "atk": "2.79M",
+        "def": "3.19M",
+        "hp": "13.5M",
+        "spd": "2.57M"
+      },
+      "gear": [
+        "+221",
+        "+220",
+        "+220",
+        "+220",
+        "+220"
+      ],
+      "technique": [
+        187,
+        187,
+        187,
+        187
+      ],
+      "charm": [
+        187,
+        187,
+        186,
+        186
+      ]
+    },
+    {
+      "file": "profile_15.png",
+      "name": "Styles",
+      "playerId": "700290801919",
+      "power": "64.1M",
+      "class": "Prophet",
+      "classLevel": 329,
+      "level": 210,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Heru",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.66K",
+      "stats": {
+        "atk": "4.19M",
+        "def": "4.36M",
+        "hp": "22.1M",
+        "spd": "3.1M"
+      },
+      "gear": [
+        "+195",
+        "+195",
+        "+195",
+        "+191",
+        "+190"
+      ],
+      "technique": [
+        185,
+        185,
+        185,
+        185
+      ],
+      "charm": [
+        185,
+        185,
+        185,
+        185
+      ]
+    },
+    {
+      "file": "profile_16.png",
+      "name": "Hazelwyrd",
+      "playerId": "700290800234",
+      "power": "46.1M",
+      "class": "Magister",
+      "classLevel": 242,
+      "level": 202,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "likes": "1.21K",
+      "stats": {
+        "atk": "4.02M",
+        "def": "2.73M",
+        "hp": "10.9M",
+        "spd": "2.71M"
+      },
+      "gear": [
+        "+202",
+        "+200",
+        "+200",
+        "+200",
+        "+200"
+      ],
+      "technique": [
+        189,
+        189,
+        189,
+        189
+      ],
+      "charm": [
+        188,
+        188,
+        188,
+        188
+      ]
+    },
+    {
+      "file": "profile_17.png",
+      "name": "Billiana",
+      "playerId": "700290802787",
+      "power": "96M",
+      "class": "Magister",
+      "classLevel": 381,
+      "level": 214,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Dumpling",
+      "fantomonSpecies": "Pandarial",
+      "likes": "4.39K",
+      "stats": {
+        "atk": "7.58M",
+        "def": "5.78M",
+        "hp": "28.1M",
+        "spd": "5.44M"
+      },
+      "gear": [
+        "+235",
+        "+230",
+        "+230",
+        "+230",
+        "+234"
+      ],
+      "technique": [
+        214,
+        214,
+        214,
+        214
+      ],
+      "charm": [
+        214,
+        214,
+        213,
+        213
+      ]
+    },
+    {
+      "file": "profile_18.png",
+      "name": "frumpy_gorilla",
+      "playerId": "700290804429",
+      "power": "69.3M",
+      "class": "Magister",
+      "classLevel": 319,
+      "level": 210,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.5K",
+      "stats": {
+        "atk": "5.25M",
+        "def": "3.89M",
+        "hp": "22.9M",
+        "spd": "3.51M"
+      },
+      "gear": [
+        "+210",
+        "+210",
+        "+205",
+        "+205",
+        "+206"
+      ],
+      "technique": [
+        192,
+        192,
+        192,
+        191
+      ],
+      "charm": [
+        191,
+        191,
+        191,
+        191
+      ]
+    },
+    {
+      "file": "profile_19.png",
+      "name": "Unorthodox",
+      "playerId": "700290800409",
+      "power": "95.5M",
+      "class": "Ravager",
+      "classLevel": 370,
+      "level": 213,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "6.43K",
+      "stats": {
+        "atk": "7.07M",
+        "def": "6.1M",
+        "hp": "27.4M",
+        "spd": "5.35M"
+      },
+      "gear": [
+        "+225",
+        "+222",
+        "+225",
+        "+225",
+        "+225"
+      ],
+      "technique": [
+        213,
+        213,
+        213,
+        213
+      ],
+      "charm": [
+        213,
+        213,
+        213,
+        212
+      ]
+    },
+    {
+      "file": "profile_20.png",
+      "name": "Javitto",
+      "playerId": "700290800479",
+      "power": "46.4M",
+      "class": "Magister",
+      "classLevel": 254,
+      "level": 203,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "2.41K",
+      "stats": {
+        "atk": "3.99M",
+        "def": "2.71M",
+        "hp": "14.8M",
+        "spd": "2.43M"
+      },
+      "gear": [
+        "+195",
+        "+195",
+        "+195",
+        "+191",
+        "+190"
+      ],
+      "technique": [
+        200,
+        199,
+        199,
+        199
+      ],
+      "charm": [
+        199,
+        199,
+        199,
+        199
+      ]
+    },
+    {
+      "file": "profile_21.png",
+      "name": "bzstar",
+      "playerId": "700290800230",
+      "power": "62M",
+      "class": "Magister",
+      "classLevel": 300,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "2.41K",
+      "stats": {
+        "atk": "4.84M",
+        "def": "3.85M",
+        "hp": "18.6M",
+        "spd": "3.3M"
+      },
+      "gear": [
+        "+210",
+        "+210",
+        "+206",
+        "+205",
+        "+205"
+      ],
+      "technique": [
+        198,
+        198,
+        197,
+        197
+      ],
+      "charm": [
+        197,
+        197,
+        197,
+        197
+      ]
+    },
+    {
+      "file": "profile_22.png",
+      "name": "Phizbin",
+      "playerId": "700290803877",
+      "power": "42.7M",
+      "class": "Magister",
+      "classLevel": 262,
+      "level": 201,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "1.45K",
+      "stats": {
+        "atk": "3.57M",
+        "def": "2.94M",
+        "hp": "12.5M",
+        "spd": "1.78M"
+      },
+      "gear": [
+        "+180",
+        "+180",
+        "+180",
+        "+180",
+        "+180"
+      ],
+      "technique": [
+        176,
+        175,
+        175,
+        175
+      ],
+      "charm": [
+        175,
+        175,
+        175,
+        175
+      ]
+    },
+    {
+      "file": "profile_23.png",
+      "name": "quid",
+      "playerId": "700290804712",
+      "power": "62.3M",
+      "class": "Templar",
+      "classLevel": 274,
+      "level": 208,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Sammy",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "2.38K",
+      "stats": {
+        "atk": "3.58M",
+        "def": "5.2M",
+        "hp": "18.2M",
+        "spd": "3.05M"
+      },
+      "gear": [
+        "+220",
+        "+217",
+        "+220",
+        "+220",
+        "+220"
+      ],
+      "technique": [
+        205,
+        205,
+        205,
+        205
+      ],
+      "charm": [
+        204,
+        204,
+        204,
+        204
+      ]
+    },
+    {
+      "file": "profile_24.png",
+      "name": "Synthia",
+      "playerId": "700290802607",
+      "power": "99.1M",
+      "class": "Magister",
+      "classLevel": 468,
+      "level": 213,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Lo",
+      "fantomonSpecies": "Pandarial",
+      "likes": "5.65K",
+      "stats": {
+        "atk": "7.8M",
+        "def": "5.45M",
+        "hp": "28.1M",
+        "spd": "4.59M"
+      },
+      "gear": [
+        "+220",
+        "+215",
+        "+215",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        226,
+        226,
+        226,
+        226
+      ],
+      "charm": [
+        226,
+        226,
+        225,
+        225
+      ]
+    },
+    {
+      "file": "profile_25.png",
+      "name": "Vetali",
+      "playerId": "700290804655",
+      "power": "77.2M",
+      "class": "Magister",
+      "classLevel": 344,
+      "level": 212,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandinha",
+      "fantomonSpecies": "Pandarial",
+      "likes": "5.66K",
+      "stats": {
+        "atk": "5.85M",
+        "def": "4.43M",
+        "hp": "21.9M",
+        "spd": "4.11M"
+      },
+      "gear": [
+        "+230",
+        "+225",
+        "+225",
+        "+225",
+        "+225"
+      ],
+      "technique": [
+        206,
+        206,
+        205,
+        205
+      ],
+      "charm": [
+        205,
+        205,
+        205,
+        205
+      ]
+    },
+    {
+      "file": "profile_26.png",
+      "name": "Awrath",
+      "playerId": "700290802292",
+      "power": "73.9M",
+      "class": "Ravager",
+      "classLevel": 303,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "7.76K",
+      "stats": {
+        "atk": "5.13M",
+        "def": "4.35M",
+        "hp": "23.4M",
+        "spd": "4.3M"
+      },
+      "gear": [
+        "+220",
+        "+216",
+        "+220",
+        "+220",
+        "+220"
+      ],
+      "technique": [
+        202,
+        202,
+        201,
+        201
+      ],
+      "charm": [
+        201,
+        201,
+        201,
+        201
+      ]
+    },
+    {
+      "file": "profile_27.png",
+      "name": "GMango",
+      "playerId": "700290803734",
+      "power": "60.4M",
+      "class": "Templar",
+      "classLevel": 288,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "1.55K",
+      "stats": {
+        "atk": "3.78M",
+        "def": "4.02M",
+        "hp": "19.5M",
+        "spd": "2.96M"
+      },
+      "gear": [
+        "+197",
+        "+200",
+        "+196",
+        "+200",
+        "+195"
+      ],
+      "technique": [
+        195,
+        195,
+        194,
+        194
+      ],
+      "charm": [
+        194,
+        194,
+        194,
+        194
+      ]
+    },
+    {
+      "file": "profile_28.png",
+      "name": "Crew",
+      "playerId": "700290801754",
+      "power": "53.9M",
+      "class": "Magister",
+      "classLevel": 300,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "likes": "1.9K",
+      "stats": {
+        "atk": "4.26M",
+        "def": "3.22M",
+        "hp": "15.7M",
+        "spd": "2.86M"
+      },
+      "gear": [
+        "+196",
+        "+195",
+        "+195",
+        "+195",
+        "+195"
+      ],
+      "technique": [
+        194,
+        194,
+        194,
+        194
+      ],
+      "charm": [
+        194,
+        194,
+        194,
+        194
+      ]
+    },
+    {
+      "file": "profile_29.png",
+      "name": "soulmaster",
+      "playerId": "700290801224",
+      "power": "70.6M",
+      "class": "Magister",
+      "classLevel": 307,
+      "level": 209,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Panda",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.47K",
+      "stats": {
+        "atk": "5.22M",
+        "def": "4.12M",
+        "hp": "20.6M",
+        "spd": "3.39M"
+      },
+      "gear": [
+        "+210",
+        "+205",
+        "+205",
+        "+206",
+        "+210"
+      ],
+      "technique": [
+        194,
+        194,
+        194,
+        193
+      ],
+      "charm": [
+        193,
+        193,
+        193,
+        193
+      ]
+    },
+    {
+      "file": "profile_30.png",
+      "name": "Shai-roa",
+      "playerId": "700290804817",
+      "power": "56.6M",
+      "class": "Magister",
+      "classLevel": 329,
+      "level": 210,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "1.77K",
+      "stats": {
+        "atk": "4.49M",
+        "def": "3.41M",
+        "hp": "14.3M",
+        "spd": "2.53M"
+      },
+      "gear": [
+        "+225",
+        "+225",
+        "+224",
+        "+224",
+        "+224"
+      ],
+      "technique": [
+        189,
+        189,
+        189,
+        189
+      ],
+      "charm": [
+        189,
+        189,
+        189,
+        189
+      ]
+    },
+    {
+      "file": "profile_31.png",
+      "name": "Hopo",
+      "playerId": "700290803022",
+      "power": "61.2M",
+      "class": "Magister",
+      "classLevel": 283,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "2.57K",
+      "stats": {
+        "atk": "4.72M",
+        "def": "3.88M",
+        "hp": "17.9M",
+        "spd": "3.14M"
+      },
+      "gear": [
+        "+210",
+        "+205",
+        "+205",
+        "+206",
+        "+205"
+      ],
+      "technique": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "charm": [
+        197,
+        197,
+        197,
+        196
+      ]
+    },
+    {
+      "file": "profile_32.png",
+      "name": "Ballistics",
+      "playerId": "700290801306",
+      "power": "79.5M",
+      "class": "Ravager",
+      "classLevel": 458,
+      "level": 212,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "7.96K",
+      "stats": {
+        "atk": "4.51M",
+        "def": "4.39M",
+        "hp": "21.8M",
+        "spd": "4.25M"
+      },
+      "gear": [
+        "+175",
+        "+175",
+        "+177",
+        "+175",
+        "+175"
+      ],
+      "technique": [
+        171,
+        171,
+        171,
+        170
+      ],
+      "charm": [
+        180,
+        170,
+        170,
+        170
+      ]
+    },
+    {
+      "file": "profile_33.png",
+      "name": "eanaila",
+      "playerId": "700290803275",
+      "power": "60.2M",
+      "class": "Magister",
+      "classLevel": 265,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "2.71K",
+      "stats": {
+        "atk": "4.89M",
+        "def": "3.69M",
+        "hp": "19M",
+        "spd": "2.87M"
+      },
+      "gear": [
+        "+203",
+        "+200",
+        "+200",
+        "+200",
+        "+200"
+      ],
+      "technique": [
+        187,
+        187,
+        187,
+        187
+      ],
+      "charm": [
+        187,
+        186,
+        186,
+        186
+      ]
+    },
+    {
+      "file": "profile_34.png",
+      "name": "JogadorSolitario",
+      "playerId": "700290801409",
+      "power": "61.6M",
+      "class": "Ravager",
+      "classLevel": 281,
+      "level": 208,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "5.22K",
+      "stats": {
+        "atk": "3.94M",
+        "def": "3.87M",
+        "hp": "21.1M",
+        "spd": "4.03M"
+      },
+      "gear": [
+        "+210",
+        "+205",
+        "+206",
+        "+205",
+        "+205"
+      ],
+      "technique": [
+        199,
+        199,
+        199,
+        199
+      ],
+      "charm": [
+        199,
+        199,
+        199,
+        198
+      ]
+    },
+    {
+      "file": "profile_35.png",
+      "name": "Myrocha",
+      "playerId": "700290800372",
+      "power": "71M",
+      "class": "Magister",
+      "classLevel": 356,
+      "level": 213,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "3.16K",
+      "stats": {
+        "atk": "4.82M",
+        "def": "4.03M",
+        "hp": "21.9M",
+        "spd": "3.22M"
+      },
+      "gear": [
+        "+225",
+        "+225",
+        "+225",
+        "+224",
+        "+225"
+      ],
+      "technique": [
+        207,
+        207,
+        207,
+        207
+      ],
+      "charm": [
+        207,
+        207,
+        207,
+        206
+      ]
+    },
+    {
+      "file": "profile_36.png",
+      "name": "kabojjin",
+      "playerId": "700290805108",
+      "power": "74.1M",
+      "class": "Prophet",
+      "classLevel": 290,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.02K",
+      "stats": {
+        "atk": "4.62M",
+        "def": "4.54M",
+        "hp": "28.6M",
+        "spd": "3.86M"
+      },
+      "gear": [
+        "+215",
+        "+212",
+        "+215",
+        "+215",
+        "+215"
+      ],
+      "technique": [
+        193,
+        193,
+        192,
+        192
+      ],
+      "charm": [
+        192,
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "file": "profile_37.png",
+      "name": "IBlank",
+      "playerId": "700290801198",
+      "power": "64.8M",
+      "class": "Magister",
+      "classLevel": 293,
+      "level": 209,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.65K",
+      "stats": {
+        "atk": "4.88M",
+        "def": "3.46M",
+        "hp": "21.7M",
+        "spd": "3.66M"
+      },
+      "gear": [
+        "+220",
+        "+217",
+        "+215",
+        "+215",
+        "+220"
+      ],
+      "technique": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "charm": [
+        200,
+        200,
+        200,
+        199
+      ]
+    },
+    {
+      "file": "profile_38.png",
+      "name": "1e",
+      "playerId": "700290801323",
+      "power": "59.1M",
+      "class": "Magister",
+      "classLevel": 269,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "2.91K",
+      "stats": {
+        "atk": "4.62M",
+        "def": "3.6M",
+        "hp": "16.8M",
+        "spd": "3.09M"
+      },
+      "gear": [
+        "+208",
+        "+205",
+        "+210",
+        "+205",
+        "+205"
+      ],
+      "technique": [
+        196,
+        196,
+        196,
+        195
+      ],
+      "charm": [
+        195,
+        195,
+        195,
+        195
+      ]
+    },
+    {
+      "file": "profile_39.png",
+      "name": "TUDboat",
+      "playerId": "700290802794",
+      "power": "63.1M",
+      "class": "Ravager",
+      "classLevel": 267,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Po",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.13K",
+      "stats": {
+        "atk": "4.48M",
+        "def": "3.69M",
+        "hp": "20.8M",
+        "spd": "3.9M"
+      },
+      "gear": [
+        "+210",
+        "+210",
+        "+205",
+        "+205",
+        "+207"
+      ],
+      "technique": [
+        196,
+        196,
+        196,
+        196
+      ],
+      "charm": [
+        196,
+        196,
+        195,
+        195
+      ]
+    },
+    {
+      "file": "profile_40.png",
+      "name": "Nevsnight",
+      "playerId": "700290801943",
+      "power": "57.2M",
+      "class": "Magister",
+      "classLevel": 255,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "2.19K",
+      "stats": {
+        "atk": "4.33M",
+        "def": "3.59M",
+        "hp": "18.7M",
+        "spd": "2.94M"
+      },
+      "gear": [
+        "+219",
+        "+214",
+        "+214",
+        "+219",
+        "+214"
+      ],
+      "technique": [
+        195,
+        195,
+        195,
+        195
+      ],
+      "charm": [
+        195,
+        195,
+        194,
+        194
+      ]
+    },
+    {
+      "file": "profile_41.png",
+      "name": "BanDalgom",
+      "playerId": "700290800726",
+      "power": "72.4M",
+      "class": "Prophet",
+      "classLevel": 388,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.23K",
+      "stats": {
+        "atk": "4.39M",
+        "def": "4.23M",
+        "hp": "24.9M",
+        "spd": "4.01M"
+      },
+      "gear": [
+        "+198",
+        "+198",
+        "+198",
+        "+198",
+        "+197"
+      ],
+      "technique": [
+        194,
+        194,
+        194,
+        194
+      ],
+      "charm": [
+        194,
+        194,
+        193,
+        193
+      ]
+    },
+    {
+      "file": "profile_42.png",
+      "name": "Vizir",
+      "playerId": "700290800775",
+      "power": "57.6M",
+      "class": "Templar",
+      "classLevel": 269,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Fiery",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "2.8K",
+      "stats": {
+        "atk": "3.3M",
+        "def": "4.16M",
+        "hp": "18.2M",
+        "spd": "2.97M"
+      },
+      "gear": [
+        "+194",
+        "+195",
+        "+195",
+        "+195",
+        "+195"
+      ],
+      "technique": [
+        185,
+        185,
+        185,
+        185
+      ],
+      "charm": [
+        184,
+        184,
+        184,
+        184
+      ]
+    },
+    {
+      "file": "profile_43.png",
+      "name": "KittyLinwe",
+      "playerId": "700290804848",
+      "power": "76.8M",
+      "class": "Prophet",
+      "classLevel": 355,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Gucci",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.19K",
+      "stats": {
+        "atk": "5.32M",
+        "def": "4.48M",
+        "hp": "25.9M",
+        "spd": "4.07M"
+      },
+      "gear": [
+        "+210",
+        "+206",
+        "+205",
+        "+205",
+        "+208"
+      ],
+      "technique": [
+        188,
+        188,
+        188,
+        188
+      ],
+      "charm": [
+        187,
+        187,
+        187,
+        187
+      ]
+    },
+    {
+      "file": "profile_44.png",
+      "name": "Silent_Rin",
+      "playerId": "700290804521",
+      "power": "62.2M",
+      "class": "Prophet",
+      "classLevel": 274,
+      "level": 206,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.33K",
+      "stats": {
+        "atk": "4.02M",
+        "def": "4.47M",
+        "hp": "22.9M",
+        "spd": "3.19M"
+      },
+      "gear": [
+        "+198",
+        "+196",
+        "+196",
+        "+195",
+        "+195"
+      ],
+      "technique": [
+        187,
+        187,
+        187,
+        187
+      ],
+      "charm": [
+        186,
+        186,
+        186,
+        186
+      ]
+    },
+    {
+      "file": "profile_45.png",
+      "name": "Vilhelm",
+      "playerId": "700290802403",
+      "power": "58.3M",
+      "class": "Magister",
+      "classLevel": 274,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "likes": "2.36K",
+      "stats": {
+        "atk": "4.55M",
+        "def": "3.67M",
+        "hp": "18.3M",
+        "spd": "3.27M"
+      },
+      "gear": [
+        "+210",
+        "+209",
+        "+205",
+        "+205",
+        "+205"
+      ],
+      "technique": [
+        193,
+        193,
+        192,
+        192
+      ],
+      "charm": [
+        192,
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "file": "profile_46.png",
+      "name": "etna",
+      "playerId": "700290800540",
+      "power": "71.5M",
+      "class": "Prophet",
+      "classLevel": 304,
+      "level": 208,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "4.16K",
+      "stats": {
+        "atk": "4.72M",
+        "def": "4.24M",
+        "hp": "27.6M",
+        "spd": "3.47M"
+      },
+      "gear": [
+        "+210",
+        "+210",
+        "+210",
+        "+210",
+        "+210"
+      ],
+      "technique": [
+        202,
+        201,
+        201,
+        201
+      ],
+      "charm": [
+        201,
+        201,
+        201,
+        201
+      ]
+    },
+    {
+      "file": "profile_47.png",
+      "name": "Lyrix",
+      "playerId": "700290800551",
+      "power": "71.3M",
+      "class": "Ravager",
+      "classLevel": 281,
+      "level": 212,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.79K",
+      "stats": {
+        "atk": "4.62M",
+        "def": "4M",
+        "hp": "20.9M",
+        "spd": "4.51M"
+      },
+      "gear": [
+        "+234",
+        "+234",
+        "+233",
+        "+233",
+        "+233"
+      ],
+      "technique": [
+        207,
+        206,
+        206,
+        206
+      ],
+      "charm": [
+        206,
+        206,
+        206,
+        206
+      ]
+    },
+    {
+      "file": "profile_48.png",
+      "name": "PickleBoi",
+      "playerId": "700290800895",
+      "power": "58.6M",
+      "class": "Prophet",
+      "classLevel": 275,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "likes": "2.5K",
+      "stats": {
+        "atk": "3.53M",
+        "def": "4.24M",
+        "hp": "21.5M",
+        "spd": "3.42M"
+      },
+      "gear": [
+        "+202",
+        "+205",
+        "+205",
+        "+205",
+        "+205"
+      ],
+      "technique": [
+        199,
+        198,
+        198,
+        198
+      ],
+      "charm": [
+        198,
+        198,
+        198,
+        198
+      ]
+    },
+    {
+      "file": "profile_49.png",
+      "name": "Yuri_Adakada",
+      "playerId": "700290802708",
+      "power": "55M",
+      "class": "Prophet",
+      "classLevel": 273,
+      "level": 202,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "likes": "4.78K",
+      "stats": {
+        "atk": "3.36M",
+        "def": "3.27M",
+        "hp": "22M",
+        "spd": "2.71M"
+      },
+      "gear": [
+        "+185",
+        "+185",
+        "+185",
+        "+185",
+        "+185"
+      ],
+      "technique": [
+        186,
+        185,
+        185,
+        185
+      ],
+      "charm": [
+        185,
+        185,
+        185,
+        185
+      ]
+    },
+    {
+      "file": "profile_50.png",
+      "name": "Hanaroll",
+      "playerId": "700290805182",
+      "power": "60.3M",
+      "class": "Templar",
+      "classLevel": 266,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "3.05K",
+      "stats": {
+        "atk": "3.65M",
+        "def": "4.47M",
+        "hp": "23.2M",
+        "spd": "2.98M"
+      },
+      "gear": [
+        "+210",
+        "+201",
+        "+205",
+        "+205",
+        "+201"
+      ],
+      "technique": [
+        195,
+        195,
+        195,
+        195
+      ],
+      "charm": [
+        195,
+        195,
+        195,
+        195
+      ]
+    },
+    {
+      "file": "profile_51.png",
+      "name": "Scissorhands",
+      "playerId": "700290800695",
+      "power": "57.5M",
+      "class": "Ravager",
+      "classLevel": 307,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "fantomonSpecies": "Aegiswing",
+      "likes": "2.94K",
+      "stats": {
+        "atk": "3.92M",
+        "def": "3.63M",
+        "hp": "18.8M",
+        "spd": "3.49M"
+      },
+      "gear": [
+        "+200",
+        "+200",
+        "+200",
+        "+197",
+        "+195"
+      ],
+      "technique": [
+        194,
+        193,
+        193,
+        193
+      ],
+      "charm": [
+        193,
+        193,
+        193,
+        193
+      ]
+    },
+    {
+      "file": "profile_52.png",
+      "name": "Yu",
+      "playerId": "700290803086",
+      "power": "52.1M",
+      "class": "Templar",
+      "classLevel": 281,
+      "level": 203,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "likes": "2.2K",
+      "stats": {
+        "atk": "3.09M",
+        "def": "3.95M",
+        "hp": "17.8M",
+        "spd": "2.55M"
+      },
+      "gear": [
+        "+200",
+        "+200",
+        "+200",
+        "+200",
+        "+200"
+      ],
+      "technique": [
+        185,
+        185,
+        185,
+        184
+      ],
+      "charm": [
+        184,
+        184,
+        184,
+        184
+      ]
+    },
+    {
+      "file": "profile_53.png",
+      "name": "Nope",
+      "playerId": "700290801395",
+      "power": "55.6M",
+      "class": "Magister",
+      "classLevel": 280,
+      "level": 205,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "likes": "2.42K",
+      "stats": {
+        "atk": "4.09M",
+        "def": "3.48M",
+        "hp": "16.5M",
+        "spd": "2.97M"
+      },
+      "gear": [
+        "+209",
+        "+209",
+        "+209",
+        "+208",
+        "+208"
+      ],
+      "technique": [
+        202,
+        202,
+        202,
+        202
+      ],
+      "charm": [
+        202,
+        202,
+        202,
+        201
+      ]
+    },
+    {
+      "file": "profile_54.png",
+      "name": "CingCing",
+      "playerId": "700290805183",
+      "power": "73.5M",
+      "class": "Magister",
+      "classLevel": 306,
+      "level": 209,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Pandarial",
+      "fantomonSpecies": "Pandarial",
+      "likes": "4.75K",
+      "stats": {
+        "atk": "5.77M",
+        "def": "4.7M",
+        "hp": "21.4M",
+        "spd": "3.74M"
+      },
+      "gear": [
+        "+220",
+        "+210",
+        "+210",
+        "+212",
+        "+215"
+      ],
+      "technique": [
+        204,
+        204,
+        204,
+        203
+      ],
+      "charm": [
+        203,
+        203,
+        203,
+        203
+      ]
+    },
+    {
+      "file": "profile_55.png",
+      "name": "Omicron",
+      "playerId": "700290801591",
+      "power": "49.6M",
+      "class": "Magister",
+      "classLevel": 283,
+      "level": 200,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Aegiswing",
+      "likes": "2.04K",
+      "stats": {
+        "atk": "3.98M",
+        "def": "2.96M",
+        "hp": "14.6M",
+        "spd": "2.37M"
+      },
+      "gear": [
+        "+195",
+        "+193",
+        "+190",
+        "+190",
+        "+190"
+      ],
+      "technique": [
+        184,
+        184,
+        184,
+        184
+      ],
+      "charm": [
+        184,
+        183,
+        183,
+        183
+      ]
+    },
+    {
+      "file": "profile_56.png",
+      "name": "Xember",
+      "playerId": "700290801130",
+      "power": "54.9M",
+      "class": "Ravager",
+      "classLevel": 262,
+      "level": 204,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "3.37K",
+      "stats": {
+        "atk": "3.35M",
+        "def": "3.13M",
+        "hp": "18M",
+        "spd": "3.38M"
+      },
+      "gear": [
+        "+215",
+        "+215",
+        "+215",
+        "+216",
+        "+215"
+      ],
+      "technique": [
+        205,
+        205,
+        205,
+        204
+      ],
+      "charm": [
+        204,
+        204,
+        204,
+        204
+      ]
+    },
+    {
+      "file": "profile_57.png",
+      "name": "Depressionitself",
+      "playerId": "700290801598",
+      "power": "69.1M",
+      "class": "Magister",
+      "classLevel": 322,
+      "level": 211,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Sputschi",
+      "fantomonSpecies": "Pandarial",
+      "likes": "3.59K",
+      "stats": {
+        "atk": "5.17M",
+        "def": "3.82M",
+        "hp": "21.2M",
+        "spd": "3.55M"
+      },
+      "gear": [
+        "+205",
+        "+202",
+        "+200",
+        "+200",
+        "+205"
+      ],
+      "technique": [
+        187,
+        187,
+        187,
+        187
+      ],
+      "charm": [
+        187,
+        186,
+        186,
+        186
+      ]
+    },
+    {
+      "file": "profile_58.png",
+      "name": "YūmaKuga",
+      "playerId": "700290805223",
+      "power": "43.9M",
+      "class": "Magister",
+      "classLevel": 274,
+      "level": 201,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "2.84K",
+      "stats": {
+        "atk": "3.01M",
+        "def": "2.86M",
+        "hp": "12.3M",
+        "spd": "2.04M"
+      },
+      "gear": [
+        "+175",
+        "+175",
+        "+171",
+        "+175",
+        "+175"
+      ],
+      "technique": [
+        170,
+        170,
+        170,
+        170
+      ],
+      "charm": [
+        170,
+        170,
+        170,
+        170
+      ]
+    },
+    {
+      "file": "profile_59.png",
+      "name": "VuDuh",
+      "playerId": "700290803566",
+      "power": "37.9M",
+      "class": "Ravager",
+      "classLevel": 277,
+      "level": 196,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Nyxarchon",
+      "fantomonSpecies": "Nyxarchon",
+      "likes": "1.54K",
+      "stats": {
+        "atk": "2.68M",
+        "def": "1.91M",
+        "hp": "9.14M",
+        "spd": "1.91M"
+      },
+      "gear": [
+        "+193",
+        "+190",
+        "+189",
+        "+189",
+        "+189"
+      ],
+      "technique": [
+        186,
+        186,
+        186,
+        186
+      ],
+      "charm": [
+        186,
+        186,
+        185,
+        185
+      ]
+    },
+    {
+      "file": "profile_60.png",
+      "name": "XLemonL",
+      "playerId": "700290800386",
+      "power": "89.8M",
+      "class": "Magister",
+      "classLevel": 370,
+      "level": 210,
+      "badges": {
+        "rank": "Master III",
+        "guildTitle": "Zenith",
+        "serverTitle": "Windward Grace"
+      },
+      "fantomon": "Treeeeeeee",
+      "fantomonSpecies": "Pandarial",
+      "likes": "7.55K",
+      "stats": {
+        "atk": "7.28M",
+        "def": "5.48M",
+        "hp": "28.1M",
+        "spd": "4.18M"
+      },
+      "gear": [
+        "+235",
+        "+235",
+        "+230",
+        "+235",
+        "+235"
+      ],
+      "technique": [
+        217,
+        216,
+        216,
+        216
+      ],
+      "charm": [
+        216,
+        216,
+        216,
+        216
+      ]
+    }
+  ]
+}

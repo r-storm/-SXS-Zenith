@@ -9,6 +9,7 @@
     { "from": "Billiana", "to": "Billythekid", "on": "2026-12-06", "proof": "player ID" },
     { "from": "LigmaPickle", "to": "PickleBoi", "on": "2026-12-06", "proof": "confirmed by guild officer" },
     { "from": "Baki", "to": "RIP-Baki", "on": "2026-12-06", "proof": "confirmed by guild officer" },
-    { "from": "JetPilot", "to": "ripJet", "on": "2026-12-06", "proof": "confirmed by guild officer" }
+    { "from": "JetPilot", "to": "ripJet", "on": "2026-12-06", "proof": "confirmed by guild officer" },
+    { "from": "Billythekid", "to": "Billiana", "on": "2026-12-14", "proof": "player ID" }
   ]
 }

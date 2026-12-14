@@ -1,0 +1,789 @@
+{
+  "capturedAt": "2026-12-14T12:01:00.000Z",
+  "label": "Week 13",
+  "season": 3,
+  "roster": [
+    {
+      "name": "Karny",
+      "power": "104M",
+      "rank": "Master III",
+      "week": "2.03K",
+      "total": "27.2K",
+      "login": "1h",
+      "role": "Deputy"
+    },
+    {
+      "name": "Synthia",
+      "power": "99.1M",
+      "rank": "Master III",
+      "week": "1.94K",
+      "total": "16.2K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "Billiana",
+      "power": "96M",
+      "rank": "Master III",
+      "week": "1.97K",
+      "total": "26.5K",
+      "login": "5h",
+      "role": "Member"
+    },
+    {
+      "name": "Unorthodox",
+      "power": "95.5M",
+      "rank": "Master III",
+      "week": "1.96K",
+      "total": "25.1K",
+      "login": "7h",
+      "role": "Member"
+    },
+    {
+      "name": "XLemonL",
+      "power": "89.8M",
+      "rank": "Master III",
+      "week": "1.14K",
+      "total": "41.5K",
+      "login": "3d",
+      "role": "Member"
+    },
+    {
+      "name": "Beicin",
+      "power": "87.2M",
+      "rank": "Master III",
+      "week": "1.91K",
+      "total": "27.7K",
+      "login": "14m",
+      "role": "Member"
+    },
+    {
+      "name": "Sparklie",
+      "power": "83.2M",
+      "rank": "Master III",
+      "week": "1.96K",
+      "total": "37.6K",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "Ballistics",
+      "power": "79.5M",
+      "rank": "Master III",
+      "week": "1.79K",
+      "total": "42.1K",
+      "login": "11h",
+      "role": "Member"
+    },
+    {
+      "name": "Шипр",
+      "power": "77.2M",
+      "rank": "Master III",
+      "week": "820",
+      "total": "820",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "Vetali",
+      "power": "77.2M",
+      "rank": "Master III",
+      "week": "1.96K",
+      "total": "41.1K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "KittyLinwe",
+      "power": "76.8M",
+      "rank": "Master III",
+      "week": "1.87K",
+      "total": "28.1K",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "CronosLogia",
+      "power": "75.1M",
+      "rank": "Master III",
+      "week": "1.95K",
+      "total": "39.9K",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "kabojjin",
+      "power": "74.1M",
+      "rank": "Master III",
+      "week": "1.94K",
+      "total": "36.1K",
+      "login": "14h",
+      "role": "Member"
+    },
+    {
+      "name": "Awrath",
+      "power": "73.9M",
+      "rank": "Master III",
+      "week": "2.05K",
+      "total": "29.8K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "CingCing",
+      "power": "73.5M",
+      "rank": "Master III",
+      "week": "1.91K",
+      "total": "39.5K",
+      "login": "20h",
+      "role": "Member"
+    },
+    {
+      "name": "kyo.",
+      "power": "72.9M",
+      "rank": "Master III",
+      "week": "1.98K",
+      "total": "43.8K",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "BanDalgom",
+      "power": "72.4M",
+      "rank": "Master III",
+      "week": "1.98K",
+      "total": "23.4K",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "etna",
+      "power": "71.5M",
+      "rank": "Master III",
+      "week": "1.57K",
+      "total": "39.2K",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "Lyrix",
+      "power": "71.3M",
+      "rank": "Master III",
+      "week": "1.97K",
+      "total": "40.6K",
+      "login": "18h",
+      "role": "Member"
+    },
+    {
+      "name": "Myrocha",
+      "power": "71M",
+      "rank": "Master III",
+      "week": "1.06K",
+      "total": "1.06K",
+      "login": "13h",
+      "role": "Member"
+    },
+    {
+      "name": "soulmaster",
+      "power": "70.6M",
+      "rank": "Master III",
+      "week": "1.96K",
+      "total": "42.9K",
+      "login": "10h",
+      "role": "Member"
+    },
+    {
+      "name": "frumpy_gorilla",
+      "power": "69.3M",
+      "rank": "Master III",
+      "week": "2K",
+      "total": "38.5K",
+      "login": "6h",
+      "role": "Member"
+    },
+    {
+      "name": "Ouvreboites",
+      "power": "69.2M",
+      "rank": "Master III",
+      "week": "2.03K",
+      "total": "40.4K",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "Depressionitself",
+      "power": "69.1M",
+      "rank": "Master III",
+      "week": "1.31K",
+      "total": "28.1K",
+      "login": "1d",
+      "role": "Member"
+    },
+    {
+      "name": "Philins",
+      "power": "66.9M",
+      "rank": "Master III",
+      "week": "1.84K",
+      "total": "39.8K",
+      "login": "40m",
+      "role": "Member"
+    },
+    {
+      "name": "IBlank",
+      "power": "64.8M",
+      "rank": "Master III",
+      "week": "1.96K",
+      "total": "28.6K",
+      "login": "15h",
+      "role": "Member"
+    },
+    {
+      "name": "Styles",
+      "power": "64.1M",
+      "rank": "Master III",
+      "week": "1.79K",
+      "total": "20.9K",
+      "login": "3h",
+      "role": "Member"
+    },
+    {
+      "name": "AsterBlaze",
+      "power": "63.7M",
+      "rank": "Master III",
+      "week": "910",
+      "total": "24.9K",
+      "login": "Online",
+      "role": "Leader"
+    },
+    {
+      "name": "TUDboat",
+      "power": "63.1M",
+      "rank": "Master III",
+      "week": "1.8K",
+      "total": "12.3K",
+      "login": "16h",
+      "role": "Member"
+    },
+    {
+      "name": "quid",
+      "power": "62.3M",
+      "rank": "Master III",
+      "week": "2.01K",
+      "total": "5.53K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "Silent_Rin",
+      "power": "62.2M",
+      "rank": "Master III",
+      "week": "1.67K",
+      "total": "18.5K",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "bzstar",
+      "power": "62M",
+      "rank": "Master III",
+      "week": "1.04K",
+      "total": "1.04K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "JogadorSolitario",
+      "power": "61.6M",
+      "rank": "Master III",
+      "week": "2.03K",
+      "total": "7.09K",
+      "login": "12h",
+      "role": "Member"
+    },
+    {
+      "name": "Hopo",
+      "power": "61.2M",
+      "rank": "Master III",
+      "week": "1.77K",
+      "total": "2.5K",
+      "login": "11h",
+      "role": "Member"
+    },
+    {
+      "name": "Riven",
+      "power": "60.5M",
+      "rank": "Master III",
+      "week": "0",
+      "total": "37.2K",
+      "login": "7d",
+      "role": "Deputy"
+    },
+    {
+      "name": "GMango",
+      "power": "60.4M",
+      "rank": "Master III",
+      "week": "810",
+      "total": "810",
+      "login": "9h",
+      "role": "Member"
+    },
+    {
+      "name": "Hanaroll",
+      "power": "60.3M",
+      "rank": "Master III",
+      "week": "1.89K",
+      "total": "33.4K",
+      "login": "19h",
+      "role": "Member"
+    },
+    {
+      "name": "eanaila",
+      "power": "60.2M",
+      "rank": "Master III",
+      "week": "1.1K",
+      "total": "1.1K",
+      "login": "12h",
+      "role": "Member"
+    },
+    {
+      "name": "1e",
+      "power": "59.1M",
+      "rank": "Master III",
+      "week": "1.82K",
+      "total": "29.2K",
+      "login": "15h",
+      "role": "Member"
+    },
+    {
+      "name": "PickleBoi",
+      "power": "58.6M",
+      "rank": "Master III",
+      "week": "1.98K",
+      "total": "27.6K",
+      "login": "18h",
+      "role": "Member"
+    },
+    {
+      "name": "Vilhelm",
+      "power": "58.3M",
+      "rank": "Master III",
+      "week": "840",
+      "total": "840",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "Vizir",
+      "power": "57.6M",
+      "rank": "Master III",
+      "week": "2.03K",
+      "total": "32.3K",
+      "login": "17h",
+      "role": "Member"
+    },
+    {
+      "name": "Scissorhands",
+      "power": "57.5M",
+      "rank": "Master III",
+      "week": "1.69K",
+      "total": "9.79K",
+      "login": "19h",
+      "role": "Member"
+    },
+    {
+      "name": "Nevsnight",
+      "power": "57.2M",
+      "rank": "Master III",
+      "week": "1.26K",
+      "total": "1.26K",
+      "login": "16h",
+      "role": "Member"
+    },
+    {
+      "name": "Shai-roa",
+      "power": "56.6M",
+      "rank": "Master III",
+      "week": "2.05K",
+      "total": "28K",
+      "login": "10h",
+      "role": "Member"
+    },
+    {
+      "name": "Nope",
+      "power": "55.6M",
+      "rank": "Master III",
+      "week": "1.35K",
+      "total": "1.35K",
+      "login": "20h",
+      "role": "Member"
+    },
+    {
+      "name": "Yuri_Adakada",
+      "power": "55M",
+      "rank": "Master III",
+      "week": "2.03K",
+      "total": "25.3K",
+      "login": "18h",
+      "role": "Member"
+    },
+    {
+      "name": "Xember",
+      "power": "54.9M",
+      "rank": "Master III",
+      "week": "1.86K",
+      "total": "39.6K",
+      "login": "21h",
+      "role": "Member"
+    },
+    {
+      "name": "Crew",
+      "power": "53.9M",
+      "rank": "Master III",
+      "week": "1.68K",
+      "total": "3.11K",
+      "login": "9h",
+      "role": "Member"
+    },
+    {
+      "name": "Yukka",
+      "power": "53.4M",
+      "rank": "Master III",
+      "week": "830",
+      "total": "830",
+      "login": "2h",
+      "role": "Member"
+    },
+    {
+      "name": "Yu",
+      "power": "52.1M",
+      "rank": "Master III",
+      "week": "1.15K",
+      "total": "1.15K",
+      "login": "20h",
+      "role": "Member"
+    },
+    {
+      "name": "PureNight",
+      "power": "51.4M",
+      "rank": "Master III",
+      "week": "2.01K",
+      "total": "16.8K",
+      "login": "1h",
+      "role": "Member"
+    },
+    {
+      "name": "Omicron",
+      "power": "49.6M",
+      "rank": "Master III",
+      "week": "1.8K",
+      "total": "4.47K",
+      "login": "20h",
+      "role": "Member"
+    },
+    {
+      "name": "Mila",
+      "power": "48.1M",
+      "rank": "Master III",
+      "week": "1.94K",
+      "total": "30.5K",
+      "login": "15m",
+      "role": "Member"
+    },
+    {
+      "name": "Tangiro",
+      "power": "47.9M",
+      "rank": "Master III",
+      "week": "940",
+      "total": "940",
+      "login": "2h",
+      "role": "Member"
+    },
+    {
+      "name": "Javitto",
+      "power": "46.4M",
+      "rank": "Master III",
+      "week": "1.9K",
+      "total": "9.69K",
+      "login": "7h",
+      "role": "Member"
+    },
+    {
+      "name": "Hazelwyrd",
+      "power": "46.1M",
+      "rank": "Master III",
+      "week": "1K",
+      "total": "10.6K",
+      "login": "5h",
+      "role": "Member"
+    },
+    {
+      "name": "YūmaKuga",
+      "power": "43.9M",
+      "rank": "Master III",
+      "week": "250",
+      "total": "10.2K",
+      "login": "1d",
+      "role": "Member"
+    },
+    {
+      "name": "Phizbin",
+      "power": "42.7M",
+      "rank": "Master III",
+      "week": "70",
+      "total": "3.59K",
+      "login": "8h",
+      "role": "Member"
+    },
+    {
+      "name": "VuDuh",
+      "power": "37.9M",
+      "rank": "Master III",
+      "week": "510",
+      "total": "29.2K",
+      "login": "2d",
+      "role": "Member"
+    }
+  ],
+  "conquest": [
+    {
+      "name": "Ballistics",
+      "dmg": "307B"
+    },
+    {
+      "name": "XLemonL",
+      "dmg": "293B"
+    },
+    {
+      "name": "Synthia",
+      "dmg": "266B"
+    },
+    {
+      "name": "Karny",
+      "dmg": "263B"
+    },
+    {
+      "name": "Unorthodox",
+      "dmg": "190B"
+    },
+    {
+      "name": "Billiana",
+      "dmg": "187B"
+    },
+    {
+      "name": "Beicin",
+      "dmg": "167B"
+    },
+    {
+      "name": "Vetali",
+      "dmg": "136B"
+    },
+    {
+      "name": "Sparklie",
+      "dmg": "128B"
+    },
+    {
+      "name": "CingCing",
+      "dmg": "97.3B"
+    },
+    {
+      "name": "CronosLogia",
+      "dmg": "75.4B"
+    },
+    {
+      "name": "Awrath",
+      "dmg": "75.2B"
+    },
+    {
+      "name": "kabojjin",
+      "dmg": "52.2B"
+    },
+    {
+      "name": "frumpy_gorilla",
+      "dmg": "47.4B"
+    },
+    {
+      "name": "Depressionitself",
+      "dmg": "42.8B"
+    },
+    {
+      "name": "kyo.",
+      "dmg": "39.5B"
+    },
+    {
+      "name": "Philins",
+      "dmg": "34.6B"
+    },
+    {
+      "name": "Lyrix",
+      "dmg": "32.5B"
+    },
+    {
+      "name": "AsterBlaze",
+      "dmg": "30.5B"
+    },
+    {
+      "name": "KittyLinwe",
+      "dmg": "29.9B"
+    },
+    {
+      "name": "IBlank",
+      "dmg": "27.5B"
+    },
+    {
+      "name": "JogadorSolitario",
+      "dmg": "25.4B"
+    },
+    {
+      "name": "BanDalgom",
+      "dmg": "22.2B"
+    },
+    {
+      "name": "TUDboat",
+      "dmg": "21B"
+    },
+    {
+      "name": "Ouvreboites",
+      "dmg": "16.9B"
+    },
+    {
+      "name": "soulmaster",
+      "dmg": "16.6B"
+    },
+    {
+      "name": "1e",
+      "dmg": "15B"
+    },
+    {
+      "name": "Mila",
+      "dmg": "14.9B"
+    },
+    {
+      "name": "Xember",
+      "dmg": "13.5B"
+    },
+    {
+      "name": "Riven",
+      "dmg": "12.9B"
+    },
+    {
+      "name": "Шипр",
+      "dmg": "11.3B"
+    },
+    {
+      "name": "etna",
+      "dmg": "10.8B"
+    },
+    {
+      "name": "Scissorhands",
+      "dmg": "9.26B"
+    },
+    {
+      "name": "eanaila",
+      "dmg": "9.22B"
+    },
+    {
+      "name": "Yuri_Adakada",
+      "dmg": "8.63B"
+    },
+    {
+      "name": "YūmaKuga",
+      "dmg": "7.87B"
+    },
+    {
+      "name": "Styles",
+      "dmg": "7.38B"
+    },
+    {
+      "name": "Javitto",
+      "dmg": "7B"
+    },
+    {
+      "name": "Vizir",
+      "dmg": "6.9B"
+    },
+    {
+      "name": "Hanaroll",
+      "dmg": "6.43B"
+    },
+    {
+      "name": "Hazelwyrd",
+      "dmg": "5.27B"
+    },
+    {
+      "name": "Hopo",
+      "dmg": "4.48B"
+    },
+    {
+      "name": "PickleBoi",
+      "dmg": "3.73B"
+    },
+    {
+      "name": "PureNight",
+      "dmg": "3.56B"
+    },
+    {
+      "name": "Shai-roa",
+      "dmg": "2.57B"
+    },
+    {
+      "name": "bzstar",
+      "dmg": "2.45B"
+    },
+    {
+      "name": "VuDuh",
+      "dmg": "2.39B"
+    },
+    {
+      "name": "Yukka",
+      "dmg": "2.27B"
+    },
+    {
+      "name": "Silent_Rin",
+      "dmg": "2.22B"
+    },
+    {
+      "name": "GMango",
+      "dmg": "1.98B"
+    },
+    {
+      "name": "quid",
+      "dmg": "1.63B"
+    },
+    {
+      "name": "Omicron",
+      "dmg": "1.17B"
+    },
+    {
+      "name": "Tangiro",
+      "dmg": "900M"
+    },
+    {
+      "name": "Nope",
+      "dmg": "841M"
+    },
+    {
+      "name": "Vilhelm",
+      "dmg": "783M"
+    },
+    {
+      "name": "Myrocha",
+      "dmg": "629M"
+    },
+    {
+      "name": "Nevsnight",
+      "dmg": "463M"
+    },
+    {
+      "name": "Crew",
+      "dmg": "458M"
+    },
+    {
+      "name": "Phizbin",
+      "dmg": "417M"
+    },
+    {
+      "name": "Yu",
+      "dmg": "88.7M"
+    }
+  ]
+}
